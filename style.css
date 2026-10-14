@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; background: #f1f7f6; margin: 0; }
+main { max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+h1 { color: #023436; }
+form { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+input, button { padding: 0.5rem; font-size: 1rem; }
+button { background: #028090; color: white; border: none; border-radius: 4px; cursor: pointer; }
+#message { color: #b24c1d; min-height: 1.2rem; }
+ul { list-style: none; padding: 0; }
+li { background: white; padding: 0.75rem; margin-bottom: 0.5rem; border-radius: 6px;
+     display: flex; justify-content: space-between; align-items: center; }
